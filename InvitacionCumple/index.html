@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Estás Invitado!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <button id="openBtn" class="primary-btn">¡Abre tu sorpresa!</button>
+
+        <div id="invitationCard" class="card hidden">
+            <h1 class="title">¡Es mi Cumpleaños! 🎉</h1>
+            <p class="subtitle">Y estás cordialmente invitado a la mejor fiesta del año.</p>
+
+            <div class="details">
+                <div class="detail-item">
+                    <span class="icon" aria-hidden="true">📅</span>
+                    <p>Sábado, 28 de Octubre</p>
+                </div>
+                <div class="detail-item">
+                    <span class="icon" aria-hidden="true">⏰</span>
+                    <p>8:00 PM - Hasta el amanecer</p>
+                </div>
+                <div class="detail-item">
+                    <span class="icon" aria-hidden="true">📍</span>
+                    <p>Mi Casa<br><small>Calle Fiesta 123, Ciudad Feliz</small></p>
+                </div>
+            </div>
+
+            <p class="rsvp">¡No faltes! Confirma tu asistencia pronto.</p>
+        </div>
+    </div>
+
+    <!-- Librería externa para el efecto de confeti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
